@@ -61,7 +61,7 @@ DenseNet с двумя добавлениями:
 | geom | горизонтальный flip, `RandomResizedCrop(150, scale=(0.6, 1.0))`, `RandomAffine(degrees=10, translate=(0.1, 0.1))` |
 | color | geom + `ColorJitter(0.2, 0.2, 0.2, 0.05)` |
 | cutmix | color + `CutMix(alpha=1.0)` на батче |
-| vflip | geom + вертикальный flip: ломает метку, потому что небо оказывается внизу |
+| vflip | geom + вертикальный flip |
 
 ## 3. Лестница
 
